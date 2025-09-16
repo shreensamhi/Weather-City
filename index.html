@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather</title>
+  <link rel="stylesheet" href="css/all.min.css">
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg py-4">
+  <div class="container px-5">
+    <a class="navbar-brand fw-bold fs-4" href="#"><i class="fa-solid fa-smog fa-2xl fa-beat me-1" data-fa-transform="left-4"></i> Weather</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto w-50 justify-content-around">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">News</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Live Cameras</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Photos</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#">Cnotact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+ <main>
+<header>
+  <div class="container py-5">
+  <div class="position-relative">
+    <input type="search" id="search" class="form-control w-100 border-0 rounded-1 py-3 px-3" placeholder="Find your location...">
+    <input type="button" value="Search" id="submit" class="border-0 rounded-1">
+  </div>
+  </div>
+</header>
+<section class="foreCast">
+  <div class="container">
+    <div class="row justify-content-center">
+  </div>
+  </div>
+</section>
+ </main>
+
+ <footer >
+  <div class="container py-4">
+    <div class="position-relative">
+    <input type="search" id="subscribe" class="w-100 border-0 rounded-1 py-3 px-3" placeholder="Enter your email to subscribe...">
+    <input type="button" value="Subscribe" id="submit" class="border-0 rounded-1">
+    </div>
+  <div class="footerIcons d-flex justify-content-between mt-4 flex-wrap">
+    <p>Copyright 2014 Company name. Designed by Themezy. All rights reserved</p>
+    <ul class="list-unstyled d-flex w-50 justify-content-lg-around justify-content-between">
+      <li><i class="fa-brands fa-facebook-f"></i></li>
+      <li><i class="fa-brands fa-twitter"></i></li>
+      <li><i class="fa-brands fa-google"></i></li>
+      <li><i class="fa-brands fa-whatsapp"></i></li>
+    </ul>
+  </div>
+  </div>
+ </footer>
+
+
+<div id="loader" class="d-none justify-content-center align-items-center position-fixed top-0 bottom-0 start-0 end-0 bg-black">
+  <span class="loader"></span>
+</div>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/java.js"></script>
+</body>
+
+</html>
